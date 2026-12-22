@@ -22,7 +22,7 @@ pyrtlsdr = {extras = ["lib"], version = "^0.3.0"}
 setuptools = "^73.0.1"
 numpy = "^2.1.0"
 datetime = "^5.5"
-black = "^24.8.0"
+black = ">=24.8,<27.0"
 pandas = "^2.2.2"
 matplotlib = "^3.9.2"
 pdoc = "^14.6.0"
